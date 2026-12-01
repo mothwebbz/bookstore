@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  /* Your Custom BookStore Colors */
+  --bg-cream: #E8DCC4;
+  --text-dark: #123F36;
+  --primary-green: #2A6B5C;
+  --accent-gold: #C49A45;
+}
+
+/* 
+  We removed the dark mode media query because your new color palette 
+  is specifically designed for this warm, light aesthetic. 
+*/
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: Arial, Helvetica, sans-serif;
+  /* This ensures the background stays cream even if you scroll past the content */
+  min-height: 100vh; 
+}
+
+/* Optional: Customizing scrollbar to match the theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-cream); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary-green); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dark); 
+}
